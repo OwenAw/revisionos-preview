@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Revision OS · Design preview</title>
+<style>
+  :root{--navy:#0f2747;--orange:#f28c28;--bg:#f5f3ee;--muted:#5b6b80}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans SC",sans-serif;background:var(--bg);color:var(--navy)}
+  .bar{background:var(--navy);color:#fff;text-align:center;font:700 12px/1 system-ui;letter-spacing:.12em;padding:8px}
+  main{max-width:1040px;margin:0 auto;padding:40px 20px 60px}
+  h1{font-size:clamp(28px,5vw,40px);margin:0 0 8px}
+  p.lead{color:var(--muted);margin:0 0 32px;font-size:17px;line-height:1.5}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+  .card{background:#fff;border:1px solid #e4e0d6;border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+  .card img{width:100%;display:block;aspect-ratio:16/10;object-fit:cover;object-position:top;border-bottom:1px solid #eee}
+  .body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+  .tag{font-size:12px;font-weight:700;color:var(--orange);text-transform:uppercase;letter-spacing:.08em}
+  h2{margin:0;font-size:22px}
+  .body p{margin:0;color:var(--muted);line-height:1.5}
+  .rec{display:inline-block;background:#fff3e6;color:#a4520a;font-size:12px;font-weight:700;border-radius:999px;padding:4px 10px;width:max-content}
+  .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
+  a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;font-weight:700;text-decoration:none}
+  a.primary{background:var(--orange);color:var(--navy)}
+  a.ghost{border:1.5px solid #d8d3c7;color:var(--navy)}
+  a.btn:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+  footer{margin-top:36px;color:var(--muted);font-size:14px;line-height:1.5}
+</style>
+</head>
+<body>
+<div class="bar">PREVIEW · ResuMate</div>
+<main>
+  <h1>Revision OS · Hero design directions</h1>
+  <p class="lead">Two directions for the top of the landing page. Open each one to see the animations and try the EN / BM / 中文 switch, on desktop and on your phone.</p>
+  <div class="grid">
+    <article class="card">
+      <img src="previews/shots/a-desktop.png" alt="Direction A hero, desktop" width="1440" height="900">
+      <div class="body">
+        <span class="tag">Direction A</span>
+        <h2>Refined &amp; calm</h2>
+        <span class="rec">Our recommendation</span>
+        <p>Warm off-white background, sharper type and calm motion. Clean and credible for students and competition judges.</p>
+        <div class="btns">
+          <a class="btn primary" href="previews/direction-a.html">Open A</a>
+          <a class="btn ghost" href="previews/shots/a-mobile.png">Mobile screenshot</a>
+        </div>
+      </div>
+    </article>
+    <article class="card">
+      <img src="previews/shots/b-desktop.png" alt="Direction B hero, desktop" width="1440" height="900">
+      <div class="body">
+        <span class="tag">Direction B</span>
+        <h2>Bold &amp; playful</h2>
+        <p>Navy background, bigger type, orange highlights and pixel accents that echo the course games.</p>
+        <div class="btns">
+          <a class="btn primary" href="previews/direction-b.html">Open B</a>
+          <a class="btn ghost" href="previews/shots/b-mobile.png">Mobile screenshot</a>
+        </div>
+      </div>
+    </article>
+  </div>
+  <footer>Hero section only, as a first step. Images are placeholders until the original assets arrive. "Log in" and "Order online" will link to your app once its address is confirmed.</footer>
+</main>
+</body>
+</html>
