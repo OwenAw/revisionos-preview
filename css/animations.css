@@ -1,0 +1,40 @@
+@media(hover:hover) and (pointer:fine){
+ a[href]:hover,.languages button:enabled:hover{text-decoration:underline;text-underline-offset:4px}
+ .actions a:hover,.order:hover{text-decoration:none}
+}
+@media(prefers-reduced-motion:no-preference){
+ @keyframes assemble{from{opacity:0;transform:translate(var(--x),-15%) rotate(var(--r)) scale(.86)}}
+ @keyframes drift{50%{transform:translateY(-1.5%)}}
+ @keyframes float{50%{transform:translateY(-5%) scale(1.025)}}
+ .assembly .sheet,.assembly .sample{animation:assemble .95s cubic-bezier(.17,.8,.25,1) backwards}
+ .sheet:nth-child(2){animation-delay:.19s}
+ .sample{animation-delay:.38s}
+ .assembly .stack{animation:drift 6s 1.4s infinite ease-in-out}
+ .floating .buddy{animation:float 4s infinite ease-in-out}
+ .actions > [data-link],.buddy img,.logo img{transition:transform .35s cubic-bezier(.17,1.55,.42,1)}
+ .actions > [data-link]:active,.order:active,button:enabled:active{transform:scale(.97)!important}
+ @media(hover:hover) and (pointer:fine){
+ .floating .buddy:hover img,.animated-logo .logo:hover img{transform:translateY(-6%) scale(1.07)}
+ }
+}
+
+
+#ring{display:none}
+@media(prefers-reduced-motion:no-preference){
+ @keyframes draw{from{transform:scaleY(0)}}
+ @media(min-width:900px){@keyframes draw{from{transform:scaleX(0)}}}
+ .steps.draw:before{animation:draw 1s ease-out}
+ .case:active,summary:active{opacity:.8}
+ @media(hover:hover) and (pointer:fine){
+  #ring.active{position:fixed;display:grid;place-items:center;top:-15px;left:-15px;width:30px;height:30px;border:1px solid #677fa7;border-radius:50%;pointer-events:none;z-index:12;opacity:0;transition:opacity .15s}
+  #ring span{display:none}
+  #ring.hot{border-color:var(--orange)}
+  #ring.view{background:var(--orange);color:var(--deep)}
+  #ring.view span{display:block;font-size:8px;font-weight:700}
+  .case{transition:transform .22s ease-out}
+  .case:after{content:"";position:absolute;inset:0;opacity:0;pointer-events:none;background:radial-gradient(circle at var(--x) var(--y),#ffffff70,transparent 55%);transition:opacity .25s}
+  .case:hover:after{opacity:1}
+  @keyframes wobble{25%{transform:rotate(-6deg)}75%{transform:rotate(6deg)}}
+  .wobble .group>div:hover img{animation:wobble .42s steps(4) 2}
+ }
+}

@@ -1,67 +1,126 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>Revision OS · Design preview</title>
-<style>
-  :root{--navy:#0f2747;--orange:#f28c28;--bg:#f5f3ee;--muted:#5b6b80}
-  *{box-sizing:border-box}
-  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans SC",sans-serif;background:var(--bg);color:var(--navy)}
-  .bar{background:var(--navy);color:#fff;text-align:center;font:700 12px/1 system-ui;letter-spacing:.12em;padding:8px}
-  main{max-width:1040px;margin:0 auto;padding:40px 20px 60px}
-  h1{font-size:clamp(28px,5vw,40px);margin:0 0 8px}
-  p.lead{color:var(--muted);margin:0 0 32px;font-size:17px;line-height:1.5}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
-  .card{background:#fff;border:1px solid #e4e0d6;border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
-  .card img{width:100%;display:block;aspect-ratio:16/10;object-fit:cover;object-position:top;border-bottom:1px solid #eee}
-  .body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
-  .tag{font-size:12px;font-weight:700;color:var(--orange);text-transform:uppercase;letter-spacing:.08em}
-  h2{margin:0;font-size:22px}
-  .body p{margin:0;color:var(--muted);line-height:1.5}
-  .rec{display:inline-block;background:#fff3e6;color:#a4520a;font-size:12px;font-weight:700;border-radius:999px;padding:4px 10px;width:max-content}
-  .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
-  a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;font-weight:700;text-decoration:none}
-  a.primary{background:var(--orange);color:var(--navy)}
-  a.ghost{border:1.5px solid #d8d3c7;color:var(--navy)}
-  a.btn:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
-  footer{margin-top:36px;color:var(--muted);font-size:14px;line-height:1.5}
-</style>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Revision OS | Exam workbooks from your own notes</title>
+<meta name="description" content="Turn lecture notes and past papers into a topic-by-topic exam workbook. Explore real sample pages, compare plans and order on Telegram.">
+<meta property="og:title" content="Revision OS | Exam workbooks from your own notes">
+<meta property="og:description" content="Turn lecture notes and past papers into a topic-by-topic exam workbook. Explore real sample pages, compare plans and order on Telegram.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://owenaw.github.io/revisionos-preview/">
+<meta property="og:url" content="https://owenaw.github.io/revisionos-preview/">
+<meta property="og:image" content="https://owenaw.github.io/revisionos-preview/assets/og/placeholder-share.png">
+<meta name="twitter:image" content="https://owenaw.github.io/revisionos-preview/assets/og/placeholder-share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" sizes="32x32" href="assets/icons/favicon.png">
+<link rel="apple-touch-icon" href="assets/icons/touch.png">
+<link rel="preload" href="i18n/en.json" as="fetch" crossorigin>
+<script src="js/config.js"></script>
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/animations.css">
+<script defer src="js/i18n.js"></script>
+<script defer src="js/main.js"></script>
+<script defer src="js/motion.js"></script>
 </head>
 <body>
-<div class="bar">PREVIEW · ResuMate</div>
-<main>
-  <h1>Revision OS · Hero design directions</h1>
-  <p class="lead">Two directions for the top of the landing page. Open each one to see the animations and try the EN / BM / 中文 switch, on desktop and on your phone.</p>
-  <div class="grid">
-    <article class="card">
-      <img src="previews/shots/a-desktop.png" alt="Direction A hero, desktop" width="1440" height="900">
-      <div class="body">
-        <span class="tag">Direction A</span>
-        <h2>Refined &amp; calm</h2>
-        <span class="rec">Our recommendation</span>
-        <p>Warm off-white background, sharper type and calm motion. Clean and credible for students and competition judges.</p>
-        <div class="btns">
-          <a class="btn primary" href="previews/direction-a.html">Open A</a>
-          <a class="btn ghost" href="previews/shots/a-mobile.png">Mobile screenshot</a>
-        </div>
-      </div>
-    </article>
-    <article class="card">
-      <img src="previews/shots/b-desktop.png" alt="Direction B hero, desktop" width="1440" height="900">
-      <div class="body">
-        <span class="tag">Direction B</span>
-        <h2>Bold &amp; playful</h2>
-        <p>Navy background, bigger type, orange highlights and pixel accents that echo the course games.</p>
-        <div class="btns">
-          <a class="btn primary" href="previews/direction-b.html">Open B</a>
-          <a class="btn ghost" href="previews/shots/b-mobile.png">Mobile screenshot</a>
-        </div>
-      </div>
-    </article>
-  </div>
-  <footer>Hero section only, as a first step. Images are placeholders until the original assets arrive. "Log in" and "Order online" will link to your app once its address is confirmed.</footer>
+<a href="#content" class="skip" data-i18n="skip">Skip to content</a><aside hidden data-i18n="preview">PREVIEW · ResuMate</aside>
+<header><nav data-aria="nav.main">
+<a href="index.html" class="logo"><img width="313" height="480" alt="" src="assets/mascot/mascot.png"><b data-i18n="brand">Revision <span>OS</span></b></a>
+<button class="menu" data-aria="nav.menu" aria-expanded="false" aria-controls="links"><svg viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></svg></button>
+<div id="links">
+<a href="index.html#how" data-i18n="nav.how">How it works</a>
+<a href="index.html#pricing" data-i18n="nav.pricing">Pricing</a>
+<a href="index.html#games" data-i18n="nav.games">Course games</a>
+<a href="index.html#faq" data-i18n="nav.faq">FAQ</a>
+<div class="languages" role="group" data-aria="nav.languages"><button lang="en" aria-pressed="true" data-i18n="lang.en">EN</button></div>
+<span data-link="APP_URL" data-i18n="nav.login" aria-disabled="true">Log in</span></div>
+<span class="order" data-link="APP_URL" aria-disabled="true"><span data-i18n="nav.order">Order now</span><span data-i18n="nav.short">Order</span></span></nav></header>
+<main tabindex="-1" id="content">
+<div class="hero">
+<article>
+<div class="award"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v5a6 6 0 0 1-12 0Z M6 5H2q0 6 5 6m11-6h4q0 6-5 6M12 14v5m-5 2h10m-8 0 3-3 3 3"/></svg><span data-i18n="hero.award">First Winner · FMIS+ Innovation Expo 2026, UTM</span></div>
+<h1 data-i18n="hero.title">Your notes and past papers, turned into an <mark>exam workbook</mark>.</h1>
+<p data-i18n="hero.body">Upload your lecture notes here, or send them to our Telegram bot. Get back a topic-by-topic workbook with definitions, worked examples, self-tests and common mistakes, built from your own course.</p>
+<div class="actions">
+<span class="primary" data-link="APP_URL" aria-disabled="true"><span data-i18n="hero.online">Order online</span><svg viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></span>
+<a class="secondary" data-link="TELEGRAM_BOT"><svg viewBox="0 0 24 24" style="fill:currentColor;stroke:none"><path d="M2 11 21 3q2-1 1.5 1.6l-3.3 15q-.4 2-2 1L11 16l-3 3v-5l10-8L6 13l-4-1q-2-.5 0-1"/></svg><span data-i18n="hero.telegram">Order on Telegram</span></a>
+</div>
+<small><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><span data-i18n="hero.note">From RM5 · No app to install</span></small>
+</article>
+<figure>
+<div class="stack">
+<div class="sheet"></div><div class="sheet"></div>
+<div class="sample"><div class="label"><span data-i18n="sample.course">SSCM 2613</span><b data-i18n="sample.title">Advanced Calculus — Test 2</b></div><img id="page" fetchpriority="high" width="1000" height="1415" src="assets/cases/workbook-page-2-answer-template.webp" data-alt="sample.alt" alt="Cardinality & Countability workbook page with an answer template, practice problems and common mistakes"></div>
+</div>
+<svg class="star" viewBox="0 0 24 24"><path id="spark" d="M12 0Q14 10 24 12Q14 14 12 24Q10 14 0 12Q10 10 12 0"/></svg>
+<svg class="star two" viewBox="0 0 24 24"><use href="#spark"/></svg>
+<svg class="scribble" viewBox="0 0 50 50"><path d="M4 23 8 3m8 27L36 9M24 40l23-4"/></svg>
+<div class="buddy"><img width="313" height="480" alt="" src="assets/mascot/mascot.png"></div>
+</figure>
+</div>
+<section id="how" class="white"><div class="wrap"><h2 data-i18n="how.title">How it works</h2>
+<ol class="steps group"><li><h3 data-i18n="how.step1.title">Tell the bot your subject</h3><p data-i18n="how.step1.body">Open our Telegram bot and type the course you are revising.</p></li>
+<li><h3 data-i18n="how.step2.title">Send your notes</h3><p data-i18n="how.step2.body">Lecture notes are required; past papers make it much better. PDF, Word, PowerPoint or photos.</p></li>
+<li><h3 data-i18n="how.step3.title">Pick a tier and pay</h3><p data-i18n="how.step3.body">Choose the tier and the language (English, 中文 or Bahasa Melayu), then pay by DuitNow QR.</p></li>
+<li><h3 data-i18n="how.step4.title">Get your workbook</h3><p data-i18n="how.step4.body">After payment is confirmed it usually takes a few minutes to about 15. The PDF comes back in the chat.</p></li></ol></div></section>
+<section><div class="wrap">
+<h2 data-i18n="inside.title">What's inside a workbook</h2>
+<ul class="features">
+  <li data-i18n="inside.map.title">Every question type, mapped</li>
+  <li data-i18n="inside.templates.title">Step-by-step answer templates</li>
+  <li data-i18n="inside.practice.title">Real past-paper practice</li>
+</ul>
+</div></section>
+<section class="white gallery"><div class="wrap"><h2 data-i18n="cases.title">Inside a real workbook</h2><p data-i18n="cases.course">SSCM 2613 Advanced Calculus · Test 2</p>
+<div class="group cards"><button class="case" aria-haspopup="dialog">
+<span class="thumb"><img loading="lazy" width="1000" height="1415" src="assets/cases/workbook-page-1-contents.webp" alt=""><i aria-hidden="true">↗</i></span>
+<strong data-i18n="cases.1">Contents: every question type, mapped</strong><span data-i18n="inside.map.body">A contents page that sorts the past-paper questions into types, so you know what to expect.</span></button>
+<button class="case" aria-haspopup="dialog">
+<span class="thumb"><img loading="lazy" width="1000" height="1415" src="assets/cases/workbook-page-2-answer-template.webp" alt=""><i aria-hidden="true">↗</i></span>
+<strong data-i18n="cases.2">Answer template: step-by-step method</strong><span data-i18n="inside.templates.body">For each question type: how to start, what to write, and where the marks are.</span></button>
+<button class="case" aria-haspopup="dialog">
+<span class="thumb"><img loading="lazy" width="1000" height="1415" src="assets/cases/workbook-page-3-templates-practice.webp" alt=""><i aria-hidden="true">↗</i></span>
+<strong data-i18n="cases.3">Templates + past-paper practice</strong><span data-i18n="inside.practice.body">Past-year questions with the year and marks, plus the mistakes students make most often.</span></button></div></div></section>
+<dialog aria-labelledby="current"><div class="tools"><button data-aria="cases.prev">←</button><strong id="current" aria-live="polite"></strong><button data-aria="cases.next">→</button><button autofocus data-aria="cases.close">×</button></div>
+<div class="viewer"><button data-aria="cases.zoom" aria-pressed="false"><img alt="" width="1000" height="1415"></button></div></dialog>
+<section id="pricing" class="night"><div class="wrap">
+<h2 data-i18n="pricing.title">Pricing</h2><p data-i18n="pricing.body">One subject per order. Not sure? Most people pick Standard.</p>
+<div class="plans group"><article class="plan basic"><h3 data-i18n="pricing.basic.title">Basic</h3><b class="price" data-i18n="pricing.basic.price">RM5</b><p data-i18n="pricing.basic.body">A one-page formula sheet.</p><ul data-i18n="pricing.basic.items"><li>Key formulas and definitions</li><li>Cheapest way to try it</li></ul></article>
+<article class="plan standard"><span class="popular" data-i18n="pricing.standard.badge">Most popular</span><h3 data-i18n="pricing.standard.title">Standard</h3><b class="price" data-i18n="pricing.standard.price">RM15</b><p data-i18n="pricing.standard.body">A full single-subject workbook.</p><ul data-i18n="pricing.standard.items"><li>Question types mapped</li><li>Worked examples and answer templates</li><li>Self-test and common mistakes</li></ul></article>
+<article class="plan premium"><h3 data-i18n="pricing.premium.title">Premium</h3><b class="price" data-i18n="pricing.premium.price">RM25</b><p data-i18n="pricing.premium.body">Everything in Standard, plus more practice.</p><ul data-i18n="pricing.premium.items"><li>An extra mock exam</li><li>Detailed solutions</li></ul></article></div>
+<h3 data-i18n="pricing.bundles.title">Bundles for several subjects</h3><p data-i18n="pricing.bundles.body">Buy once, then redeem one credit per subject. Each bundle includes course games.</p>
+<div class="plans bundles group"><article class="plan bundle"><h3 data-i18n="pricing.bundle.title">Bundle</h3><b class="price" data-i18n="pricing.bundle.price">RM50</b><ul data-i18n="pricing.bundle.items"><li>5 × Standard workbook credits</li><li>1 course game included (standard map)</li></ul></article>
+<article class="plan pro"><h3 data-i18n="pricing.pro.title">Pro</h3><b class="price" data-i18n="pricing.pro.price">RM88</b><ul data-i18n="pricing.pro.items"><li>5 × Premium workbook credits</li><li>5 course games included (standard map)</li></ul></article></div>
+<p data-i18n="pricing.custom">Want a custom game designed just for you? Message us to discuss.</p><p data-i18n="pricing.payment">Pay by DuitNow QR with Touch 'n Go eWallet or any banking app. Prices in Malaysian ringgit.</p></div></section>
+<section id="games"><div class="wrap split"><div>
+<b class="eyebrow" data-i18n="games.label">Course games</b><h2 data-i18n="games.title">Your course, as a game.</h2><p data-i18n="games.body">We turn your course into a map in our revision game. Each common mistake becomes a monster to beat, and real past-year questions become boss fights. The answers are calculated by the game, not typed in by hand.</p><p data-i18n="games.custom">Course games come with the Bundle and Pro packages. Want a custom game, or one for a course on its own? Message us to discuss.</p>
+<span class="game" data-link="APP_URL" aria-disabled="true"><strong data-i18n="games.try.title">Try a course game free</strong><span data-i18n="games.try.body">Chapter 1 of our MODM map (SSCM3883). No sign-up needed.</span></span>
+<span class="game" data-link="APP_URL" aria-disabled="true"><strong data-i18n="games.challenge.title">Try the 60-Second Challenge</strong><span data-i18n="games.challenge.body">Free, no sign-up. SPM and university maths, with a weekly leaderboard.</span></span></div>
+<div class="monsters"><strong data-i18n="games.map">From our MODM map (SSCM3883)</strong><div class="group"><div><img loading="lazy" src="assets/games/mon-slime.svg" alt="" width="200" height="200"><strong data-i18n="games.slime">Unflipped Cost Slime</strong><span data-i18n="games.slime.topic">Normalisation</span></div>
+<div><img loading="lazy" src="assets/games/mon-imp.svg" alt="" width="200" height="200"><strong data-i18n="games.imp">Reciprocal Imp</strong><span data-i18n="games.imp.topic">AHP</span></div>
+<div><img loading="lazy" src="assets/games/mon-phantom.svg" alt="" width="200" height="200"><strong data-i18n="games.phantom">Ideal Phantom</strong><span data-i18n="games.phantom.topic">TOPSIS</span></div></div></div>
+</div></section>
+<div class="trust wrap"><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v5a6 6 0 0 1-12 0Z M6 5H2q0 6 5 6m11-6h4q0 6-5 6M12 14v6m-5 1h10"/></svg><span data-i18n="hero.award">First Winner · FMIS+ Innovation Expo 2026, UTM</span></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 12v5q6 5 12 0v-5M22 9v8"/></svg><span data-i18n="trust.team">Made by 3.9 Club, UTM</span></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 6v5q0 6 9 11 9-5 9-11V6zM8 11l3 3 5-5"/></svg><span data-i18n="trust.files">Files deleted after 30 days</span></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2Q12 12 2 12Q12 12 12 22Q12 12 22 12Q12 12 12 2Z"/></svg><span data-i18n="trust.ai">AI-made and checked; use alongside your official materials</span></div></div>
+<section id="faq" class="white"><div class="wrap"><h2 data-i18n="faq.title">Questions</h2>
+<details name="questions"><summary data-i18n="faq.q1">How long does it take?</summary><p data-i18n="faq.a1">Message us on Telegram to check the timing. [CLIENT: confirm answer]</p></details>
+<details name="questions"><summary data-i18n="faq.q2">What files can I send?</summary><p data-i18n="faq.a2">Send your lecture notes and past-year papers. [CLIENT: confirm answer]</p></details>
+<details name="questions"><summary data-i18n="faq.q3">My notes are scans or handwritten.</summary><p data-i18n="faq.a3">Ask us on Telegram about scans or handwriting. [CLIENT: confirm answer]</p></details>
+<details name="questions"><summary data-i18n="faq.q4">Is the content always correct?</summary><p data-i18n="faq.a4">AI-generated workbooks are checked automatically but can contain mistakes. Use them alongside official materials. [CLIENT: confirm answer]</p></details>
+<details name="questions"><summary data-i18n="faq.q5">What happens to my files?</summary><p data-i18n="faq.a5">Files and workbooks are deleted automatically 30 days after your order ends. You can delete your data any time. [CLIENT: confirm answer]</p></details>
+<details name="questions"><summary data-i18n="faq.q6">Can I get a refund?</summary><p data-i18n="faq.a6">Message us on Telegram about your order. [CLIENT: confirm answer]</p></details></div></section>
+<section class="closing"><div class="wrap"><div class="buddy"><img loading="lazy" width="313" height="480" alt="" src="assets/mascot/mascot.png"></div><h2 data-i18n="closing.title">Exams coming up? Start with one subject.</h2><div class="actions">
+<span class="primary" data-link="APP_URL" aria-disabled="true"><span data-i18n="hero.online">Order online</span><svg viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></span>
+<a class="secondary" data-link="TELEGRAM_BOT"><svg viewBox="0 0 24 24" style="fill:currentColor;stroke:none"><path d="M2 11 21 3q2-1 1.5 1.6l-3.3 15q-.4 2-2 1L11 16l-3 3v-5l10-8L6 13l-4-1q-2-.5 0-1"/></svg><span data-i18n="hero.telegram">Order on Telegram</span></a>
+</div>
+</div></section>
 </main>
+<footer class="night"><div class="wrap">
+<div><b class="logo" data-i18n="footer.brand">Revision <span>OS</span></b><p data-i18n="footer.body">Exam workbooks built from your own lecture notes and past papers. Made by 3.9 Club, UTM.</p></div>
+<div><strong data-i18n="footer.contact">Get in touch</strong><span data-link="APP_URL" data-i18n="footer.online" aria-disabled="true">Order online</span><a data-link="TELEGRAM_BOT" data-i18n="footer.telegram">Order on Telegram</a><span data-link="APP_URL" data-i18n="footer.challenge" aria-disabled="true">60-Second Challenge</span><span data-link="TELEGRAM_CHANNEL" data-i18n="footer.channel" aria-disabled="true">Telegram channel</span><a data-link="TELEGRAM_CONTACT" data-i18n="footer.person">Talk to a person (@Jz_2062)</a></div>
+<div><strong data-i18n="footer.legal">Legal</strong><a href="privacy.html" data-i18n="footer.privacy">Privacy policy</a><a href="terms.html" data-i18n="footer.terms">Terms of service</a></div>
+</div><small data-i18n="footer.copyright">© 2026 Revision OS</small></footer>
+<div id="ring" aria-hidden="true"><span data-i18n="cases.view">View</span></div>
 </body>
 </html>
