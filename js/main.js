@@ -76,6 +76,7 @@ function workbook() {
 }
 
 navigation();
+document.addEventListener('languagechange', configureLinks);
 catalogue.then(() => {
   configureLinks();
   if (one(".case")) workbook();

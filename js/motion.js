@@ -98,8 +98,10 @@
     },{passive:true});
   }
   function crossfadeLanguage() {
-    document.addEventListener("languagechange",() => document.querySelector("main").animate(
-      [{opacity:.6},{opacity:1}],{duration:180}));
+    document.addEventListener("languagechange", () => {
+      if (!document.startViewTransition) document.querySelector("main").animate(
+        [{opacity:.65},{opacity:1}],{duration:180});
+    });
   }
   assembleHero();
   floatMascots();

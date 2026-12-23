@@ -38,3 +38,7 @@
   .wobble .group>div:hover img{animation:wobble .42s steps(4) 2}
  }
 }
+
+/* Root snapshots crossfade in place, including with reduced motion. */
+::view-transition-group(root){animation:none}
+::view-transition-old(root),::view-transition-new(root){animation-duration:180ms}
